@@ -1,13 +1,15 @@
 # Locations
 
-Major locations in the game world.
-
 ## Settlements
 
-- [[Shady Sands]]
-- [[The Hub]]
-- [[Junktown]]
+| Location | Region | Major Faction |
+|---|---|---|
+| [[Shady Sands]] | Central California | Shady Sands / NCR |
+| [[Junktown]] | Central California | Independent |
+| [[The Hub]] | Central California | Independent |
 
 ## Raider Territories
 
-- [[Raiders Camp]]
+| Location | Faction |
+|---|---|
+| [[Raiders Camp]] | Raiders |
