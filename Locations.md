@@ -4,10 +4,10 @@ This is the main index of locations in the world.
 
 ## Settlements
 
-- [Shady Sands](Locations/Shady-Sands)
-- [The Hub](Locations/The-Hub)
-- [Junktown](Locations/Junktown)
+- [Shady Sands](Shady-Sands)
+- [The Hub](The-Hub)
+- [Junktown](Junktown)
 
 ## Raider Territories
 
-- [Raiders Camp](Locations/Raiders-Camp)
+- [Raiders Camp](Raiders-Camp)
