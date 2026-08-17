@@ -1,1 +1,1 @@
-# List of locations in the game# 
+# List of locations in the game
