@@ -1,1 +1,0 @@
-Shady sands page.
