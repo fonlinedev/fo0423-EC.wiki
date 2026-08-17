@@ -1,15 +1,13 @@
 # Locations
 
+This is the main index of locations in the world.
+
 ## Settlements
 
-| Location | Region | Major Faction |
-|---|---|---|
-| [[Shady Sands]] | Central California | Shady Sands / NCR |
-| [[Junktown]] | Central California | Independent |
-| [[The Hub]] | Central California | Independent |
+- [Shady Sands](Locations/Shady-Sands)
+- [The Hub](Locations/The-Hub)
+- [Junktown](Locations/Junktown)
 
 ## Raider Territories
 
-| Location | Faction |
-|---|---|
-| [[Raiders Camp]] | Raiders |
+- [Raiders Camp](Locations/Raiders-Camp)

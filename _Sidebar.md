@@ -1,14 +1,4 @@
-## World
+# Wiki
 
-- [[Home]]
-- [[Locations]]
-- [[Characters]]
-- [[Factions]]
-- [[Quests]]
-
-## Reference
-
-- [[Dialogue]]
-- [[Items]]
-- [[Creatures]]
-- [[Lore]]
+- [Home](Home)
+- [Locations](Locations)
